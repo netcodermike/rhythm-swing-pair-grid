@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compare straight and swung timing on a grid and audition the pattern at a chosen tempo.">
+  <title>Rhythm Swing Pair Grid</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<main class="lab rhythm">
+  <div class="intro"><div><h1>Rhythm Swing Pair Grid</h1><p>Compare straight and swung timing on a grid and audition the pattern at a chosen tempo.</p></div><a href="https://github.com/netcodermike/rhythm-swing-pair-grid">Project source ↗</a></div>
+  <div class="workspace">
+    <section class="panel stage" aria-labelledby="stage-title">
+      <h2 id="stage-title">One bar · eighth-note timing</h2>
+      <svg id="plot" class="plot" viewBox="0 0 600 360" role="img" aria-label="Straight and swung eighth-note onset lanes"></svg>
+      <dl id="stats" class="stats"></dl>
+      <div id="results"></div>
+      <p id="status" aria-live="polite"></p>
+    </section>
+    <section class="panel settings" aria-label="Experiment controls">
+      <h2>Controls</h2>
+
+        <label>Tempo <output id="tempo-value"></output><input id="tempo" type="range" min="40" max="220" value="100"></label>
+        <label>Swing <output id="swing-value"></output><input id="swing" type="range" min="50" max="75" value="66"></label>
+        <fieldset><legend>Pattern hits</legend><div id="pattern" class="pattern"></div></fieldset>
+        <div class="actions"><button id="straight" type="button">Play straight</button><button id="swung" type="button">Play swung</button><button id="stop" type="button">Stop</button></div>
+      <details><summary>How it works</summary><p>Swing shifts every second eighth note. The first and second intervals still add up to one quarter-note beat at the chosen tempo.</p></details>
+    </section>
+  </div>
+</main>
+</body>
+</html>
