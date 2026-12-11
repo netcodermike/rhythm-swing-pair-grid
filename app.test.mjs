@@ -22,3 +22,9 @@ test('50 percent is even and pattern hits stay distinct', () => {
   assert.throws(() => swingBar(0, .5), RangeError);
   assert.throws(() => swingBar(90, .85), RangeError);
 });
+
+test('invalid patterns and tempos cannot make inconsistent bars', () => {
+  assert.throws(() => swingBar(100, .66, '11111111'), RangeError);
+  assert.throws(() => swingBar(100, .66, Array(8)), RangeError);
+  assert.throws(() => swingBar(Number.MIN_VALUE, .66), RangeError);
+});

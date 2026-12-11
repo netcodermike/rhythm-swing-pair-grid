@@ -12,6 +12,8 @@ Toggle the eight pattern hits, set the tempo and swing share, and audition a bar
 
 From the repository root, run `python -m http.server 8000` and open [localhost:8000](http://localhost:8000/). All inputs are processed in the browser.
 
+Choose a preset for an offbeat, quarter-note, or full eighth-note pattern. Editing any hit switches the selector to Custom.
+
 ## Verify
 
 Run `node --test` with Node.js 22 or newer.
